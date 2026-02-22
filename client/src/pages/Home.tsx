@@ -33,25 +33,25 @@ export default function Home() {
         <div className="container relative z-10 text-white pt-20">
           <div className="max-w-3xl animate-in slide-in-from-bottom-10 duration-700 fade-in">
             <span className="inline-block px-3 py-1 rounded-full bg-accent text-white text-sm font-bold mb-6">
-              #1 SIP Panel Technology
+              #1 Технология СИП-панелей
             </span>
             <h1 className="text-4xl md:text-6xl font-display font-bold leading-tight mb-6">
-              Build Your Dream Home <br />
-              <span className="text-primary-foreground">Fast, Warm & Reliable</span>
+              Постройте дом своей мечты <br />
+              <span className="text-primary-foreground">Быстро, Тепло и Надежно</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl leading-relaxed">
-              Energy-efficient SIP panel houses from the manufacturer. 
-              Construction in 2-3 weeks with a 50-year warranty.
+              Энергоэффективные дома из СИП-панелей от производителя. 
+              Строительство за 2-3 недели с гарантией 50 лет.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link href="/projects">
                 <Button size="lg" className="h-14 px-8 text-lg bg-primary hover:bg-primary/90 border-0">
-                  View Projects
+                  Смотреть проекты
                 </Button>
               </Link>
               <Link href="/contact">
                 <Button size="lg" variant="outline" className="h-14 px-8 text-lg border-2 border-white text-white bg-transparent hover:bg-white hover:text-slate-900">
-                  Get Consultation
+                  Получить консультацию
                 </Button>
               </Link>
             </div>
@@ -63,32 +63,32 @@ export default function Home() {
       <section id="technology" className="py-20 bg-slate-50">
         <div className="container">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-4">Why Choose SIP Technology?</h2>
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-4">Почему выбирают СИП-технологию?</h2>
             <p className="text-muted-foreground">
-              Structural Insulated Panels (SIP) offer superior insulation and structural strength compared to traditional methods.
+              Структурные изоляционные панели (СИП) обеспечивают превосходную изоляцию и прочность по сравнению с традиционными методами.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <FeatureCard 
               icon={<Leaf className="h-8 w-8 text-primary" />}
-              title="Energy Efficient"
-              description="Save up to 60% on heating costs thanks to superior thermal insulation properties."
+              title="Энергоэффективность"
+              description="Экономия до 60% на отоплении благодаря уникальным теплоизоляционным свойствам."
             />
             <FeatureCard 
               icon={<Clock className="h-8 w-8 text-primary" />}
-              title="Fast Assembly"
-              description="Complete house assembly in just 2-3 weeks, regardless of the season."
+              title="Скорость сборки"
+              description="Полная сборка дома всего за 2-3 недели в любое время года."
             />
             <FeatureCard 
               icon={<ShieldCheck className="h-8 w-8 text-primary" />}
-              title="Durable & Safe"
-              description="Resistant to heavy loads, earthquakes, and fire-treated for maximum safety."
+              title="Долговечность"
+              description="Устойчивость к высоким нагрузкам и сейсмическая безопасность. Огнестойкая обработка."
             />
             <FeatureCard 
               icon={<Wallet className="h-8 w-8 text-primary" />} // Fixed import reference, Wallet used above too
-              title="Cost Effective"
-              description="Significantly lower foundation and construction costs compared to brick or concrete."
+              title="Экономичность"
+              description="Значительно ниже затраты на фундамент и строительство по сравнению с кирпичом или бетоном."
             />
           </div>
         </div>
@@ -99,14 +99,14 @@ export default function Home() {
         <div className="container">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
             <div>
-              <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-4">Popular Projects</h2>
+              <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-4">Популярные проекты</h2>
               <p className="text-muted-foreground max-w-xl">
-                Explore our catalog of ready-made designs optimized for comfort and efficiency.
+                Исследуйте наш каталог готовых проектов, оптимизированных для комфорта и эффективности.
               </p>
             </div>
             <Link href="/projects">
               <Button variant="ghost" className="text-primary hover:text-primary/80 group">
-                View All Projects <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
+                Все проекты <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Button>
             </Link>
           </div>
@@ -131,8 +131,8 @@ export default function Home() {
       <section id="process" className="py-20 bg-primary/5">
         <div className="container">
           <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-4">Construction Stages</h2>
-            <p className="text-muted-foreground">From foundation to housewarming in 5 simple steps.</p>
+            <h2 className="text-3xl md:text-4xl font-display font-bold text-slate-900 mb-4">Этапы строительства</h2>
+            <p className="text-muted-foreground">От фундамента до новоселья за 5 простых шагов.</p>
           </div>
 
           <div className="relative">
@@ -143,26 +143,26 @@ export default function Home() {
               <ProcessStep 
                 number="01"
                 icon={<Layers className="h-6 w-6" />}
-                title="Design & Contract"
-                description="Choose a project or create a custom one. We sign the contract and start manufacturing."
+                title="Проект и договор"
+                description="Выбираете проект или создаем индивидуальный. Подписываем договор и начинаем производство."
               />
               <ProcessStep 
                 number="02"
                 icon={<Hammer className="h-6 w-6" />}
-                title="Foundation"
-                description="Installation of screw pile or concrete foundation usually takes 1-2 days."
+                title="Фундамент"
+                description="Установка свайно-винтового или бетонного фундамента занимает 1-2 дня."
               />
               <ProcessStep 
                 number="03"
                 icon={<HomeIcon className="h-6 w-6" />} // Using basic Home icon for assembly
-                title="House Assembly"
-                description="We assemble the walls, floors, and roof on your site in 2-3 weeks."
+                title="Сборка дома"
+                description="Собираем стены, перекрытия и кровлю на вашем участке за 2-3 недели."
               />
               <ProcessStep 
                 number="04"
                 icon={<Key className="h-6 w-6" />}
-                title="Finishing & Handover"
-                description="Exterior/interior finishing, utilities connection, and handing over the keys."
+                title="Отделка и сдача"
+                description="Внешняя и внутренняя отделка, подключение коммуникаций и вручение ключей."
               />
             </div>
           </div>
@@ -175,16 +175,16 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl md:text-5xl font-display font-bold text-slate-900 mb-6 leading-tight">
-                Ready to Build Your <br />
-                <span className="text-primary">Perfect Home?</span>
+                Готовы построить свой <br />
+                <span className="text-primary">Идеальный дом?</span>
               </h2>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                Leave a request for a free consultation. We will calculate the cost of your project, 
-                answer all questions about technology, and help you choose the best layout.
+                Оставьте заявку на бесплатную консультацию. Мы рассчитаем стоимость вашего проекта, 
+                ответим на все вопросы о технологии и поможем выбрать лучшую планировку.
               </p>
               
               <ul className="space-y-4 mb-8">
-                {['Free project estimate', 'Site visit and measurement', 'Detailed construction plan', 'Mortgage assistance'].map((item) => (
+                {['Бесплатный расчет сметы', 'Выезд на замер участка', 'Детальный план строительства', 'Помощь в ипотеке'].map((item) => (
                   <li key={item} className="flex items-center gap-3">
                     <CheckCircle2 className="h-5 w-5 text-accent" />
                     <span className="font-medium text-slate-700">{item}</span>
