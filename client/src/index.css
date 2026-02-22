@@ -8,20 +8,20 @@
   --font-sans: 'Inter', sans-serif;
   --font-display: 'Montserrat', sans-serif;
 
-  /* Forest Green Theme */
+  /* WoodFrame Brown & Amber Theme */
   --background: 0 0% 100%;
-  --foreground: 123 46% 15%; /* Dark green-black text */
+  --foreground: 25 30% 15%; /* Dark brown-black text */
 
-  --primary: 123 46% 34%; /* #2E7D32 Forest Green */
+  --primary: 25 53% 18%; /* #492912 Rich Brown */
   --primary-foreground: 0 0% 98%;
 
-  --secondary: 123 30% 96%; /* Very light green tint */
-  --secondary-foreground: 123 46% 34%;
+  --secondary: 33 58% 51%; /* #CE8834 Amber/Orange */
+  --secondary-foreground: 0 0% 98%;
 
   --muted: 210 20% 96%;
   --muted-foreground: 215 16% 47%;
 
-  --accent: 38 92% 50%; /* Amber/Orange for secondary CTAs/Highlights */
+  --accent: 33 58% 51%; /* #CE8834 Amber/Orange */
   --accent-foreground: 0 0% 98%;
 
   --destructive: 0 84% 60%;
@@ -29,34 +29,34 @@
 
   --border: 214 32% 91%;
   --input: 214 32% 91%;
-  --ring: 123 46% 34%;
+  --ring: 25 53% 18%;
 
   --radius: 0.5rem;
 }
 
 .dark {
   /* Dark mode is less common for this niche, but providing basics */
-  --background: 123 46% 5%;
+  --background: 25 30% 5%;
   --foreground: 0 0% 98%;
 
-  --primary: 123 46% 34%;
-  --primary-foreground: 0 0% 98%;
+  --primary: 33 58% 51%;
+  --primary-foreground: 25 53% 18%;
 
-  --secondary: 123 30% 15%;
+  --secondary: 25 53% 18%;
   --secondary-foreground: 0 0% 98%;
 
-  --muted: 123 30% 15%;
+  --muted: 25 30% 15%;
   --muted-foreground: 215 20% 65%;
 
-  --accent: 38 92% 50%;
+  --accent: 33 58% 51%;
   --accent-foreground: 0 0% 98%;
 
   --destructive: 0 62% 30%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 123 30% 20%;
-  --input: 123 30% 20%;
-  --ring: 123 46% 34%;
+  --border: 25 30% 20%;
+  --input: 25 30% 20%;
+  --ring: 33 58% 51%;
 }
 
 @layer base {

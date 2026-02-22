@@ -32,9 +32,9 @@ export function InquiryForm() {
   return (
     <div className="bg-white rounded-2xl p-6 md:p-8 shadow-xl shadow-slate-200/50 border border-slate-100">
       <div className="mb-6">
-        <h3 className="font-display font-bold text-2xl text-slate-900">Request a Consultation</h3>
+        <h3 className="font-display font-bold text-2xl text-slate-900">Записаться на консультацию</h3>
         <p className="text-muted-foreground mt-2">
-          Fill out the form below and our specialists will contact you within 24 hours.
+          Заполните форму, и наши специалисты свяжутся с вами в течение 24 часов.
         </p>
       </div>
 
@@ -45,9 +45,9 @@ export function InquiryForm() {
             name="name"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Full Name</FormLabel>
+                <FormLabel>Имя и фамилия</FormLabel>
                 <FormControl>
-                  <Input placeholder="John Doe" {...field} className="h-11 bg-slate-50 border-slate-200 focus:bg-white transition-colors" />
+                  <Input placeholder="Иван Иванов" {...field} className="h-11 bg-slate-50 border-slate-200 focus:bg-white transition-colors" />
                 </FormControl>
                 <FormMessage />
               </FormItem>
@@ -62,7 +62,7 @@ export function InquiryForm() {
                 <FormItem>
                   <FormLabel>Email</FormLabel>
                   <FormControl>
-                    <Input type="email" placeholder="john@example.com" {...field} className="h-11 bg-slate-50 border-slate-200 focus:bg-white transition-colors" />
+                    <Input type="email" placeholder="ivan@example.com" {...field} className="h-11 bg-slate-50 border-slate-200 focus:bg-white transition-colors" />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -74,9 +74,9 @@ export function InquiryForm() {
               name="phone"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Phone</FormLabel>
+                  <FormLabel>Телефон</FormLabel>
                   <FormControl>
-                    <Input placeholder="+1 (555) 000-0000" {...field} className="h-11 bg-slate-50 border-slate-200 focus:bg-white transition-colors" />
+                    <Input placeholder="+7 (999) 000-00-00" {...field} className="h-11 bg-slate-50 border-slate-200 focus:bg-white transition-colors" />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -89,10 +89,10 @@ export function InquiryForm() {
             name="message"
             render={({ field }) => (
               <FormItem>
-                <FormLabel>Message (Optional)</FormLabel>
+                <FormLabel>Сообщение (необязательно)</FormLabel>
                 <FormControl>
-                  <Textarea 
-                    placeholder="I'm interested in the 2-story project..." 
+                  <Textarea
+                    placeholder="Меня интересует двухэтажный проект..."
                     className="min-h-[120px] bg-slate-50 border-slate-200 focus:bg-white transition-colors resize-none" 
                     {...field} 
                     value={field.value || ""} // Handle optional null/undefined
@@ -111,12 +111,12 @@ export function InquiryForm() {
             {mutation.isPending ? (
               <>
                 <Loader2 className="mr-2 h-5 w-5 animate-spin" />
-                Sending...
+                Отправка...
               </>
             ) : (
               <>
                 <Send className="mr-2 h-5 w-5" />
-                Submit Request
+                Отправить заявку
               </>
             )}
           </Button>

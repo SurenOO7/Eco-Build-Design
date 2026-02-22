@@ -14,11 +14,11 @@ export function Header() {
   }, [location]);
 
   const navItems = [
-    { label: "Home", href: "/" },
-    { label: "Projects", href: "/projects" },
-    { label: "Technology", href: "/#technology" },
-    { label: "Process", href: "/#process" },
-    { label: "Contact", href: "/contact" },
+    { label: "Главная", href: "/" },
+    { label: "Проекты", href: "/projects" },
+    { label: "Технология", href: "/#technology" },
+    { label: "Процесс", href: "/#process" },
+    { label: "Контакты", href: "/contact" },
   ];
 
   return (
@@ -30,8 +30,8 @@ export function Header() {
             <Home className="h-6 w-6" />
           </div>
           <div className="flex flex-col">
-            <span className="font-display font-bold text-xl leading-none text-primary">EcoEuroDom</span>
-            <span className="text-[10px] text-muted-foreground uppercase tracking-widest">SIP Panel Construction</span>
+            <span className="font-display font-bold text-xl leading-none text-primary">WoodFrame</span>
+            <span className="text-[10px] text-muted-foreground uppercase tracking-widest">Строительство СИП-домов</span>
           </div>
         </Link>
 
@@ -58,7 +58,7 @@ export function Header() {
             <span>(800) 511-73-25</span>
           </a>
           <Button className="hidden sm:flex bg-accent hover:bg-accent/90 text-white font-semibold shadow-md shadow-accent/20">
-            Get Quote
+            Получить расчет
           </Button>
 
           <button 
@@ -86,7 +86,7 @@ export function Header() {
                 {item.label}
               </Link>
             ))}
-            <Button className="w-full mt-2 bg-accent hover:bg-accent/90">Get Quote</Button>
+            <Button className="w-full mt-2 bg-accent hover:bg-accent/90">Получить расчет</Button>
           </nav>
         </div>
       )}

@@ -23,7 +23,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         
         {project.featured && (
           <Badge className="absolute top-4 left-4 z-20 bg-accent hover:bg-accent text-white border-none shadow-lg">
-            Featured
+            Популярный
           </Badge>
         )}
 
@@ -46,7 +46,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <div className="mt-6 grid grid-cols-2 gap-4 py-4 border-t border-b border-border/50">
           <div className="flex items-center gap-2 text-sm text-slate-600">
             <Ruler className="h-4 w-4 text-primary" />
-            <span className="font-medium">{project.area} m²</span>
+            <span className="font-medium">{project.area} м²</span>
           </div>
           <div className="flex items-center gap-2 text-sm text-slate-600">
             <Wallet className="h-4 w-4 text-primary" />
@@ -58,7 +58,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <div className="mt-6">
           <Link href={`/projects/${project.id}`}>
             <button className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-secondary text-primary font-semibold hover:bg-primary hover:text-white transition-all duration-300 group/btn">
-              View Project
+              Подробнее
               <ArrowRight className="h-4 w-4 transition-transform group-hover/btn:translate-x-1" />
             </button>
           </Link>

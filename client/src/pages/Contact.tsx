@@ -10,9 +10,9 @@ export default function Contact() {
 
       <section className="bg-slate-900 text-white py-20">
         <div className="container text-center">
-          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">Contact Us</h1>
+          <h1 className="text-4xl md:text-5xl font-display font-bold mb-4">Свяжитесь с нами</h1>
           <p className="text-slate-400 max-w-2xl mx-auto text-lg">
-            Our team is ready to answer all your questions about SIP technology and house construction.
+            Наша команда готова ответить на все ваши вопросы о СИП-технологии и строительстве домов.
           </p>
         </div>
       </section>
@@ -22,34 +22,34 @@ export default function Contact() {
           
           {/* Contact Info */}
           <div>
-            <h2 className="text-2xl font-display font-bold text-slate-900 mb-8">Get in Touch</h2>
+            <h2 className="text-2xl font-display font-bold text-slate-900 mb-8">Контактная информация</h2>
             
             <div className="space-y-8">
               <ContactItem 
                 icon={<MapPin className="h-6 w-6 text-primary" />}
-                title="Office & Production"
+                title="Офис и производство"
                 content={
                   <>
-                    <p>123 Construction Blvd</p>
-                    <p>Moscow Region, Russia</p>
+                    <p>Строительный проезд, 123</p>
+                    <p>Московская область, Россия</p>
                   </>
                 }
               />
               
               <ContactItem 
                 icon={<Phone className="h-6 w-6 text-primary" />}
-                title="Phone"
+                title="Телефон"
                 content={
                   <>
                     <p className="text-lg font-bold">8 (800) 511-73-25</p>
-                    <p className="text-slate-500 text-sm">Toll-free within Russia</p>
+                    <p className="text-slate-500 text-sm">Бесплатно по России</p>
                   </>
                 }
               />
               
               <ContactItem 
                 icon={<Mail className="h-6 w-6 text-primary" />}
-                title="Email"
+                title="Электронная почта"
                 content={
                   <a href="mailto:info@ecoeurodom.ru" className="text-primary hover:underline">
                     info@ecoeurodom.ru
@@ -59,11 +59,11 @@ export default function Contact() {
               
               <ContactItem 
                 icon={<Clock className="h-6 w-6 text-primary" />}
-                title="Working Hours"
+                title="Режим работы"
                 content={
                   <>
-                    <p>Mon - Fri: 9:00 - 18:00</p>
-                    <p>Sat - Sun: By appointment</p>
+                    <p>Пн - Пт: 9:00 - 18:00</p>
+                    <p>Сб - Вс: По записи</p>
                   </>
                 }
               />
@@ -78,7 +78,7 @@ export default function Contact() {
                }}></div>
                <div className="text-slate-400 flex flex-col items-center">
                  <MapPin className="h-10 w-10 mb-2 text-slate-300" />
-                 <span>Interactive Map Placeholder</span>
+                 <span>Интерактивная карта</span>
                </div>
             </div>
           </div>
