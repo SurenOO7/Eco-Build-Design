@@ -53,9 +53,9 @@ export function Header() {
 
         {/* Action & Mobile Toggle */}
         <div className="flex items-center gap-4">
-          <a href="tel:+1234567890" className="hidden lg:flex items-center gap-2 text-primary font-bold hover:opacity-80 transition-opacity">
+          <a href="tel:+3748005117325" className="hidden lg:flex items-center gap-2 text-primary font-bold hover:opacity-80 transition-opacity">
             <Phone className="h-4 w-4" />
-            <span>(800) 511-73-25</span>
+            <span>+374 (800) 511-73-25</span>
           </a>
           <Button className="hidden sm:flex bg-accent hover:bg-accent/90 text-white font-semibold shadow-md shadow-accent/20">
             Получить расчет
