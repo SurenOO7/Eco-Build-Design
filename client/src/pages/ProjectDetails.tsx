@@ -139,7 +139,7 @@ export default function ProjectDetails() {
               <div className="mt-8 pt-6 border-t border-slate-100 text-center">
                 <p className="text-sm text-slate-400">
                   Have questions about this project?<br />
-                  Call us: <a href="tel:8005117325" className="text-primary font-bold hover:underline">8 (800) 511-73-25</a>
+                  Call us: <a href="tel:+3748005117325" className="text-primary font-bold hover:underline">+374 (800) 511-73-25</a>
                 </p>
               </div>
             </div>
